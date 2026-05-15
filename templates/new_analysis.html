@@ -1,0 +1,61 @@
+{% extends 'base.html' %}
+
+{% block content %}
+  <div class="card">
+    <h2 class="card-title">Create a new onboarding analysis</h2>
+    <form action="{{ url_for('new_analysis') }}" method="post">
+      <div class="form-grid">
+        <div class="field-group">
+          <label for="project_name">Project name</label>
+          <input id="project_name" name="project_name" type="text" placeholder="Example Project" required />
+        </div>
+
+        <div class="field-group">
+          <label for="readme_text">README / documentation text</label>
+          <textarea id="readme_text" name="readme_text" placeholder="Paste README content..."></textarea>
+        </div>
+
+        <div class="field-group">
+          <label for="requirements_text">requirements.txt content</label>
+          <textarea id="requirements_text" name="requirements_text" placeholder="Paste requirements.txt content..."></textarea>
+        </div>
+
+        <div class="field-group">
+          <label for="package_json_text">package.json content</label>
+          <textarea id="package_json_text" name="package_json_text" placeholder="Paste package.json content..."></textarea>
+        </div>
+
+        <div class="field-group">
+          <label for="dockerfile_text">Dockerfile content</label>
+          <textarea id="dockerfile_text" name="dockerfile_text" placeholder="Paste Dockerfile content..."></textarea>
+        </div>
+
+        <div class="field-group">
+          <label for="compose_text">Docker compose content</label>
+          <textarea id="compose_text" name="compose_text" placeholder="Paste docker-compose.yml content..."></textarea>
+        </div>
+
+        <div class="field-group">
+          <label for="cicd_text">CI/CD configuration text</label>
+          <textarea id="cicd_text" name="cicd_text" placeholder="Paste CI/CD workflow or pipeline content..."></textarea>
+        </div>
+
+        <div class="field-group">
+          <label for="folder_tree_text">Folder tree text</label>
+          <textarea id="folder_tree_text" name="folder_tree_text" placeholder="Paste project folder structure..."></textarea>
+        </div>
+
+        <div class="field-group">
+          <label for="handoff_notes">Handoff notes</label>
+          <textarea id="handoff_notes" name="handoff_notes" placeholder="Paste handoff notes or onboarding details..."></textarea>
+        </div>
+
+        <div class="field-group">
+          <label for="personal_notes">Personal notes</label>
+          <textarea id="personal_notes" name="personal_notes" placeholder="Add your own observations..."></textarea>
+        </div>
+      </div>
+      <input class="button" type="submit" value="Create report" />
+    </form>
+  </div>
+{% endblock %}

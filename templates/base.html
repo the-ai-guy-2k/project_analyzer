@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Project Onboarding Analyzer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="top-actions">
+          <div>
+            <h1 class="page-title">Project Onboarding Analyzer</h1>
+            <p class="page-description">A DevOps-friendly onboarding assistant that turns pasted project artifacts into a structured analysis report.</p>
+          </div>
+          <div>
+            <a class="button" href="{{ url_for('new_analysis') }}">New analysis</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      {% block content %}{% endblock %}
+    </main>
+  </body>
+</html>

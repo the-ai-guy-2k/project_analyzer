@@ -1,0 +1,114 @@
+{% extends 'base.html' %}
+
+{% block content %}
+  <div class="card">
+    <div class="meta-row">
+      <span>{{ analysis.project_name }}</span>
+      <span>{{ analysis.created_at[:10] }}</span>
+    </div>
+    <h2 class="card-title">Analysis details</h2>
+    <p>{{ analysis.project_summary }}</p>
+  </div>
+
+  <div class="grid grid-2">
+    <div class="card">
+      <h3 class="card-title">Detected stack</h3>
+      <p>{{ analysis.detected_stack }}</p>
+    </div>
+    <div class="card">
+      <h3 class="card-title">Important files</h3>
+      <p>{{ analysis.important_files }}</p>
+    </div>
+  </div>
+
+  <div class="grid grid-2">
+    <div class="card">
+      <h3 class="card-title">Likely run commands</h3>
+      <p>{{ analysis.likely_run_commands }}</p>
+    </div>
+    <div class="card">
+      <h3 class="card-title">Dependency notes</h3>
+      <p>{{ analysis.dependency_notes }}</p>
+    </div>
+  </div>
+
+  <div class="grid grid-2">
+    <div class="card">
+      <h3 class="card-title">Environment notes</h3>
+      <p>{{ analysis.environment_notes }}</p>
+    </div>
+    <div class="card">
+      <h3 class="card-title">Docker notes</h3>
+      <p>{{ analysis.docker_notes }}</p>
+    </div>
+  </div>
+
+  <div class="grid grid-2">
+    <div class="card">
+      <h3 class="card-title">CI/CD notes</h3>
+      <p>{{ analysis.cicd_notes }}</p>
+    </div>
+    <div class="card">
+      <h3 class="card-title">Risks</h3>
+      <p>{{ analysis.risks }}</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3 class="card-title">Missing information</h3>
+    <p>{{ analysis.missing_info }}</p>
+  </div>
+
+  <div class="card">
+    <h3 class="card-title">First checks</h3>
+    <p>{{ analysis.first_checks }}</p>
+  </div>
+
+  <div class="card">
+    <h3 class="card-title">Team questions</h3>
+    <p>{{ analysis.team_questions }}</p>
+  </div>
+
+  <div class="card">
+    <h3 class="card-title">Personal notes</h3>
+    <pre>{{ analysis.personal_notes }}</pre>
+  </div>
+
+  <div class="card">
+    <h3 class="card-title">Submitted content</h3>
+    <div class="grid grid-2">
+      <div>
+        <h4>README</h4>
+        <pre>{{ analysis.readme_text }}</pre>
+      </div>
+      <div>
+        <h4>Requirements</h4>
+        <pre>{{ analysis.requirements_text }}</pre>
+      </div>
+      <div>
+        <h4>package.json</h4>
+        <pre>{{ analysis.package_json_text }}</pre>
+      </div>
+      <div>
+        <h4>Dockerfile</h4>
+        <pre>{{ analysis.dockerfile_text }}</pre>
+      </div>
+      <div>
+        <h4>Compose</h4>
+        <pre>{{ analysis.compose_text }}</pre>
+      </div>
+      <div>
+        <h4>CI/CD</h4>
+        <pre>{{ analysis.cicd_text }}</pre>
+      </div>
+      <div>
+        <h4>Folder tree</h4>
+        <pre>{{ analysis.folder_tree_text }}</pre>
+      </div>
+      <div>
+        <h4>Handoff notes</h4>
+        <pre>{{ analysis.handoff_notes }}</pre>
+      </div>
+    </div>
+  </div>
+{% endblock %}
