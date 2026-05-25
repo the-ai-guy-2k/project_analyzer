@@ -1,4 +1,3 @@
-def test_requirements_exists():
 import os
 import sys
 
