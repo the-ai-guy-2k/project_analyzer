@@ -119,6 +119,35 @@ docker run -p 5000:5000 project-onboarding-analyzer
 
 ## Portfolio Purpose
 
+## Configuration and Testing
+
+### Configuration
+
+- Use `config.example.json` and `.env.example` as templates for local configuration.
+- Do not commit real secrets or credentials to the repository. Keep sensitive values in environment variables or secret management systems.
+
+### Testing
+
+- A minimal smoke test suite exists in the `tests/` directory. Run it with:
+
+```bash
+pip install -r requirements.txt
+pip install pytest
+pytest tests/ -q
+```
+
+- The smoke tests validate that the Flask app is importable and that key repository artifacts exist.
+
+### Local Validation
+
+- To check Python syntax quickly:
+
+```bash
+python -m py_compile main.py
+```
+
+These additions support baseline repository standards and onboarding validation.
+
 Demonstrates:
 - Flask web application architecture
 - SQLite database design and queries
